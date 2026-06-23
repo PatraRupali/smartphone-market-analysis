@@ -104,17 +104,15 @@ trends — from raw data cleaning to an interactive 5-page Power BI dashboard.
 | Key Features | Price, Rating, Brand, RAM, Battery, Camera, 5G, Processor |
 
 ## 📁 Repository Structure
+
 ```
 smartphone-market-analysis/
-├── data/
-│   ├── raw/
-│   └── cleaned/
-├── notebooks/
-│   ├── 01_data_cleaning.ipynb
-│   └── 02_eda.ipynb
-├── dashboard/
-│   └── Smart_Phone_Power_BI_Dashboard.pbix
-├── screenshots/
+├── cleaned_data/                        # Cleaned dataset after preprocessing
+├── screenshots/                         # Dashboard page exports (PNG)
+├── Data_cleaning_smarphone_data.ipynb   # Data cleaning notebook
+├── EDA.ipynb                            # Exploratory data analysis notebook
+├── Smart Phone Power Bi Dashboard.pbix  # Power BI dashboard file
+├── smartphones - smartphones.csv        # Raw dataset
 └── README.md
 ```
 
