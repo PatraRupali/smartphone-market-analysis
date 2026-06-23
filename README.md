@@ -18,15 +18,20 @@ trends — from raw data cleaning to an interactive 5-page Power BI dashboard.
 ## 🔄 Project Workflow
 
 ### 1️⃣ Data Assessment
-- Loaded raw smartphone dataset (980 records, 26 columns)
+- Loaded raw smartphone dataset: **1,020 records, 11 columns** (model, price, rating, sim, 
+  processor, ram, battery, display, camera, card, os)
 - Identified quality issues: inconsistent brand naming, currency symbols in price,
-  row-level errors in processor/RAM/battery/display/camera fields
+  combined/unstructured fields (processor, RAM, battery, display, camera all packed 
+  into single text columns), row-level data errors
 
-### 2️⃣ Data Cleaning
+### 2️⃣ Data Cleaning & Feature Engineering
 - Standardized brand names (e.g. "OPPO" vs "Oppo")
 - Stripped ₹ symbols and commas from price, converted to numeric
+- Parsed and split combined text fields (processor, RAM, battery, display, camera) 
+  into separate structured numeric/categorical columns
 - Cross-referenced and corrected row-level data issues using manual audit
 - Removed unrealistically low-priced rows (<₹3,400) as likely bad data
+- **Result: cleaned dataset of 980 records across 26 structured columns**
 
 ### 3️⃣ Exploratory Data Analysis
 - Missing value analysis (ratings retained as-is to avoid imputation bias)
@@ -99,12 +104,11 @@ trends — from raw data cleaning to an interactive 5-page Power BI dashboard.
 ## 📅 Data Information
 | Detail | Info |
 |--------|------|
-| Total Records | 980 |
-| Columns | 26 |
+| Raw Records / Columns | 1,020 / 11 |
+| Cleaned Records / Columns | 980 / 26 |
 | Key Features | Price, Rating, Brand, RAM, Battery, Camera, 5G, Processor |
 
 ## 📁 Repository Structure
-
 ```
 smartphone-market-analysis/
 ├── cleaned_data/                        # Cleaned dataset after preprocessing
@@ -119,5 +123,4 @@ smartphone-market-analysis/
 ## 👤 Author
 Rupali Patra
 
-💼 LinkedIn: [your link]
 🐙 GitHub: https://github.com/PatraRupali
